@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Menu</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 3rem 1rem;
+    }
+    h1 {
+      margin-bottom: 1.5rem;
+    }
+    .filter-btns {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .filter-btns button {
+      border: none;
+      background: #333;
+      color: #fff;
+      padding: 0.5rem 1.2rem;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .filter-btns button:hover {
+      background: #555;
+    }
+    .menu-items {
+      max-width: 700px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+    .menu-item {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+    .menu-item .title {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.4rem;
+      font-weight: bold;
+    }
+    .menu-item .desc {
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Our Menu</h1>
+  <div class="filter-btns" id="filter-btns">
+    <button data-category="all">All</button>
+    <button data-category="breakfast">Breakfast</button>
+    <button data-category="lunch">Lunch</button>
+    <button data-category="dinner">Dinner</button>
+  </div>
+  <div class="menu-items" id="menu-items"></div>
+
+  <script src="menu.js"></script>
+</body>
+</html>

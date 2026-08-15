@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Slider</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #222;
+      font-family: Arial, sans-serif;
+    }
+    .slider {
+      position: relative;
+      width: 600px;
+      max-width: 90vw;
+      height: 350px;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+    .slide-track {
+      display: flex;
+      height: 100%;
+      transition: transform 0.4s ease-in-out;
+    }
+    .slide {
+      min-width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    .slide:nth-child(1) { background: #e74c3c; }
+    .slide:nth-child(2) { background: #27ae60; }
+    .slide:nth-child(3) { background: #2980b9; }
+    .slide:nth-child(4) { background: #8e44ad; }
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255,255,255,0.8);
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+    #prev-btn { left: 15px; }
+    #next-btn { right: 15px; }
+  </style>
+</head>
+<body>
+  <div class="slider">
+    <div class="slide-track" id="slide-track">
+      <div class="slide">Slide 1</div>
+      <div class="slide">Slide 2</div>
+      <div class="slide">Slide 3</div>
+      <div class="slide">Slide 4</div>
+    </div>
+    <button class="slider-btn" id="prev-btn">‹</button>
+    <button class="slider-btn" id="next-btn">›</button>
+  </div>
+
+  <script src="slider.js"></script>
+</body>
+</html>

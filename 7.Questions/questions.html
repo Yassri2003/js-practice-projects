@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Questions</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      padding: 3rem 1rem;
+    }
+    .questions {
+      max-width: 600px;
+      width: 100%;
+    }
+    .question {
+      background: #fff;
+      margin-bottom: 0.75rem;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .question-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 1.25rem;
+      cursor: pointer;
+    }
+    .question-title h4 {
+      font-size: 1rem;
+    }
+    .question-title .icon {
+      font-size: 1.2rem;
+    }
+    .question-text {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-in-out;
+      padding: 0 1.25rem;
+      color: #555;
+      line-height: 1.5;
+    }
+    .question.show-text .question-text {
+      max-height: 200px;
+      padding-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="questions" id="questions"></div>
+
+  <script src="questions.js"></script>
+</body>
+</html>

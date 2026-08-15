@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Navbar</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+    }
+    nav {
+      background: #222;
+      color: #fff;
+    }
+    .nav-center {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+    }
+    .nav-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-header h3 {
+      letter-spacing: 1px;
+    }
+    .toggle-btn {
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    .links {
+      list-style: none;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-in-out;
+    }
+    .links.show-links {
+      max-height: 300px;
+    }
+    .links li a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      padding: 0.75rem 0;
+      border-top: 1px solid #444;
+    }
+    .links li a:hover {
+      color: #f4b400;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-center">
+      <div class="nav-header">
+        <h3>Navbar</h3>
+        <button class="toggle-btn" id="toggle-btn">☰</button>
+      </div>
+      <ul class="links" id="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <script src="navbar.js"></script>
+</body>
+</html>

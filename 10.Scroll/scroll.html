@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Scroll</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+    }
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 1rem 2rem;
+      background: transparent;
+      color: #fff;
+      transition: background 0.3s ease-in-out;
+      z-index: 10;
+    }
+    nav.nav-scrolled {
+      background: #222;
+    }
+    .content {
+      height: 2000px; /* tall page, so there's something to scroll through */
+      background: linear-gradient(#87ceeb, #f4f4f4);
+      padding-top: 6rem;
+      text-align: center;
+    }
+    .back-top-btn {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: none;
+      background: #333;
+      color: #fff;
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: none; /* hidden until user scrolls down */
+    }
+    .back-top-btn.show-btn {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <nav id="navbar">
+    <h3>My Page</h3>
+  </nav>
+
+  <div class="content">
+    <h1>Scroll down to see the effects</h1>
+    <p>Keep scrolling...</p>
+  </div>
+
+  <button class="back-top-btn" id="back-top-btn">↑</button>
+
+  <script src="scroll.js"></script>
+</body>
+</html>

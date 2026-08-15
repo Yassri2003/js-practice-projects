@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Countdown</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      background: #1a1a2e;
+      color: #fff;
+    }
+    h2 {
+      margin-bottom: 2rem;
+      letter-spacing: 1px;
+    }
+    .countdown {
+      display: flex;
+      gap: 1.5rem;
+    }
+    .time-block {
+      text-align: center;
+      background: #16213e;
+      padding: 1.2rem 1.5rem;
+      border-radius: 8px;
+      min-width: 80px;
+    }
+    .time-block .value {
+      font-size: 2.5rem;
+      font-weight: bold;
+      display: block;
+    }
+    .time-block .label {
+      font-size: 0.8rem;
+      color: #aaa;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <h2>Countdown to New Year</h2>
+  <div class="countdown">
+    <div class="time-block">
+      <span class="value" id="days">00</span>
+      <span class="label">Days</span>
+    </div>
+    <div class="time-block">
+      <span class="value" id="hours">00</span>
+      <span class="label">Hours</span>
+    </div>
+    <div class="time-block">
+      <span class="value" id="minutes">00</span>
+      <span class="label">Minutes</span>
+    </div>
+    <div class="time-block">
+      <span class="value" id="seconds">00</span>
+      <span class="label">Seconds</span>
+    </div>
+  </div>
+
+  <script src="countdown.js"></script>
+</body>
+</html>
